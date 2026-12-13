@@ -4,7 +4,7 @@
   Start a line with // to hide that item (it is skipped and doesn't count).
 {% endcomment %}
 {% capture news_items %}
-**[Dec. 2026]** I will give a talk at [ComPer2026](https://people.clas.ufl.edu/yadav-himanshu/comper2026/).
+**[Dec. 2026]** I gave a talk at [ComPer2026](https://people.clas.ufl.edu/yadav-himanshu/comper2026/).
 **[Nov. 2026]** I gave a talk at [SIAM MDS26](https://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=89750).
 **[Nov. 2026]** My paper "[Distance Matrices of Ordered Point Clouds and Their Persistent Homology](https://doi.org/10.1007/s41468-026-00261-z)" has been published in the Journal of Applied and Computational Topology.
 **[Oct. 2026]** I gave a talk at the [UAlbany ATiA seminar](https://albanymath.github.io/ATiA/).
